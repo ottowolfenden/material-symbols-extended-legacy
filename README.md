@@ -477,12 +477,16 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_parentheses_box** (to go with **_json**)
 - **_array_box** (to go with **_json** and **_parentheses_box**)
 - **_linux** (penguin)
+- **_github**
 - **_ethernet** (cross-section of ethernet connector)
 - **_folder_unzip** (folder_zip with arrow up)
 - common microsoft office formats
-    - **_file_ms_word** (**draft** with W)
-    - **_file_ms_excel** (landscape **draft** with X)
-    - **_file_ms_powerpoint** (landscape **draft** with P)
+    - **ms_word** (**draft** with W)
+    - **ms_excel** (landscape **draft** with X)
+    - **ms_powerpoint** (landscape **draft** with P)
+    - **ms_word_box** (W in box)
+    - **ms_excel_box** (X in box)
+    - **ms_powerpoint_box** (P in box)
 
 </details>
 
