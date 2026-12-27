@@ -442,6 +442,27 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_mouse_left_click** (from pictogrammers mdi)
     - **_mouse_right_click** (from pictogrammers mdi)
     - **_usb_drive** (from pictogrammers mdi)
+- icons from google earth
+    - **_kml**
+    - **_to_location**
+    - **_contours**
+    - **_earth_history**
+    - **_cut_and_fill**
+    - **_path**
+    - **_polygon**
+    - **_pegman**
+    - **_location_unknown**
+    - **_select_taxlot**
+    - **_location_frame**
+    - **_slope**
+    - **_aspect**
+- dice icons
+    - **_dice_1**
+    - **_dice_2**
+    - **_dice_3** (alias to **ifl**)
+    - **_dice_4**
+    - **_dice_5** (alias to **casino**)
+    - **_dice_6**
 - programming related logos
     - **_code_svelte**
     - **_code_vite**
