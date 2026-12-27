@@ -36,7 +36,15 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- more paste icons (in addition to existing **content_paste** and **markdown_paste**)
+- paste icons (move existing mini icons further to the top left to match gboard icons) 
+    - **_paste_link** (from gboard, update existing)
+    - **_paste_values** (from gboard, update existing)
+    - **_paste_phone** (from gboard)
+    - **_paste_mail** (from gboard)
+    - **_paste_location** (from gboard)
+    - **_paste_time** (from gboard)
+    - **_paste_spark** (from gboard)
+    - **_paste_person** (from gboard)
     - **_paste_table** (small 2x2 grid)
     - **_paste_file** (small draft icon from **_folder_documents**)
     - **_paste_special** (star)
