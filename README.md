@@ -410,9 +410,7 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- paste icons (move existing mini icons further to the top left to match gboard icons) 
-    - **_paste_link** (from gboard, update existing)
-    - **_paste_values** (from gboard, update existing)
+- paste icons
     - **_paste_phone** (from gboard)
     - **_paste_mail** (from gboard)
     - **_paste_location** (from gboard)
