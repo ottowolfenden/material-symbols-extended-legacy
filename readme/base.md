@@ -37,7 +37,6 @@ Below are the icons which have been added so far (original Material Symbols are 
 
 The following is a list of icons planned to be added, in a rough priority order.
 - paste icons
-    - **_paste_phone** (from gboard)
     - **_paste_location** (from gboard)
     - **_paste_time** (from gboard)
     - **_paste_spark** (from gboard)
