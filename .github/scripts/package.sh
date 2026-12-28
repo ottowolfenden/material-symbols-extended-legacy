@@ -1,8 +1,6 @@
 #!/bin/bash
 
-cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit 1
-
-[[ "$1" == "--cancel" ]] && { printf 'cancelled\n'; exit 0; }
+cd "$(dirname "${BASH_SOURCE[0]}")"/../.. || exit 1
 
 echo 'zipping fonts directory'
 rm -f ttf-material-symbols-extended.zip

@@ -36,5 +36,4 @@ $mustupdate && { $nofetch || ! $success && ! $unzipped; } && {
     exit 0
 }
 ./src/generate-fonts.sh &&
-./src/package.sh &&
 ./src/generate-readme.sh "$($nosvgs && echo --nosvgs)"
