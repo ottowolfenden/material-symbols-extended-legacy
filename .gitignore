@@ -1,4 +1,6 @@
 src-fonts
 __pycache__
 *.zip
-readme
+readme/usage
+readme/icon-td.html
+readme/base.md
