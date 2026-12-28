@@ -1,0 +1,22 @@
+{
+    "name": "Publish",
+    "on": { "workflow_dispatch": {}, "push": { "tags": ["v*"] } },
+    "permissions": { "contents": "write" },
+    "jobs": {
+        "publish": {
+            "runs-on": "ubuntu-latest",
+            "steps": [
+                { "uses": "actions/checkout@v4", "with": { "fetch-depth": 0 } },
+                { "run": ".github/scripts/release-notes.sh > release-notes.md" },
+                {
+                    "uses": "softprops/action-gh-release@v3",
+                    "with": {
+                        "body_path": "release-notes.md",
+                        "files": "*-material-symbols-extended.zip",
+                        "fail_on_unmatched_files": true
+                    }
+                }
+            ]
+        }
+    }
+}
