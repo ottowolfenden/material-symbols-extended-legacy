@@ -7,19 +7,23 @@ mustupdate=false
 unzipped=false
 nofetch=false
 nosvgs=false
+skipunzip=false
 
 for arg in "$@"; do
     [[ "$arg" == "--mustunzip" ]] && mustunzip=true
     [[ "$arg" == "--mustupdate" ]] && mustupdate=true
+    [[ "$arg" == "--skipunzip" ]] && skipunzip=true
     [[ "$arg" == "--nofetch" ]] && nofetch=true
     [[ "$arg" == "--nosvgs" ]] && nosvgs=true
     [[ "$arg" == "--cancel" ]] && { printf 'cancelled\n'; exit 0; }
 done
 
-./src/unzip.sh && unzipped=true
-{ ! $unzipped && $mustunzip; } && {
-    printf "exiting without generating as no zip found\n"
-    exit 0
+$skipunzip || { 
+    ./src/unzip.sh && unzipped=true
+    { ! $unzipped && $mustunzip; } && {
+        printf "exiting without generating as no zip found\n"
+        exit 0
+    }
 }
 
 success=false
