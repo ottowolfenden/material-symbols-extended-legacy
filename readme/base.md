@@ -74,9 +74,9 @@ The following is a list of icons planned to be added, in a rough priority order.
 - dice icons
     - **_dice_1**
     - **_dice_2**
-    - **_dice_3** (alias to **ifl**)
+    - **_dice_3** (alias for **ifl**)
     - **_dice_4**
-    - **_dice_5** (alias to **casino**)
+    - **_dice_5** (alias for **casino**)
     - **_dice_6**
 - programming related logos
     - **_code_svelte**
@@ -94,6 +94,79 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_linux** (penguin)
 - **_github**
 - **_ethernet** (cross-section of ethernet connector)
+- alphabet and number icons
+    - **_alpha_box_a**
+    - **_alpha_circle_a**
+    - **_alpha_box_b**
+    - **_alpha_circle_b**
+    - **_alpha_box_c**
+    - **_alpha_circle_c**
+    - **_alpha_box_d**
+    - **_alpha_circle_d**
+    - **_alpha_box_e**
+    - **_alpha_circle_e**
+    - **_alpha_box_f**
+    - **_alpha_circle_f**
+    - **_alpha_box_g**
+    - **_alpha_circle_g**
+    - **_alpha_box_h**
+    - **_alpha_circle_h**
+    - **_alpha_box_i**
+    - **_alpha_circle_i**
+    - **_alpha_box_j**
+    - **_alpha_circle_j**
+    - **_alpha_box_k**
+    - **_alpha_circle_k**
+    - **_alpha_box_l**
+    - **_alpha_circle_l**
+    - **_alpha_box_m**
+    - **_alpha_circle_m**
+    - **_alpha_box_n**
+    - **_alpha_circle_n**
+    - **_alpha_box_o**
+    - **_alpha_circle_o**
+    - **_alpha_box_p**
+    - **_alpha_circle_p**
+    - **_alpha_box_q**
+    - **_alpha_circle_q**
+    - **_alpha_box_r**
+    - **_alpha_circle_r**
+    - **_alpha_box_s**
+    - **_alpha_circle_s**
+    - **_alpha_box_t**
+    - **_alpha_circle_t**
+    - **_alpha_box_u**
+    - **_alpha_circle_u**
+    - **_alpha_box_v**
+    - **_alpha_circle_v**
+    - **_alpha_box_w**
+    - **_alpha_circle_w**
+    - **_alpha_box_x**
+    - **_alpha_circle_x**
+    - **_alpha_box_y**
+    - **_alpha_circle_y**
+    - **_alpha_box_z**
+    - **_alpha_circle_z**
+    - **_num_box_0** (alias for **looks_0**)
+    - **_num_circle_0** (alias for **counter_0**)
+    - **_num_box_1** (alias for **looks_one**)
+    - **_num_circle_1** (alias for **counter_1**)
+    - **_num_box_2** (alias for **looks_two**)
+    - **_num_circle_2** (alias for **counter_2**)
+    - **_num_box_3** (alias for **looks_3**)
+    - **_num_circle_3** (alias for **counter_3**)
+    - **_num_box_4** (alias for **looks_4**)
+    - **_num_circle_4** (alias for **counter_4**)
+    - **_num_box_5** (alias for **looks_5**)
+    - **_num_circle_5** (alias for **counter_5**)
+    - **_num_box_6** (alias for **looks_6**)
+    - **_num_circle_6** (alias for **counter_6**)
+    - **_num_box_7** (alias for **looks_7**)
+    - **_num_circle_7** (alias for **counter_7**)
+    - **_num_box_8** (alias for **looks_8**)
+    - **_num_circle_8** (alias for **counter_8**)
+    - **_num_box_9** (alias for **looks_9**)
+    - **_num_circle_9** (alias for **counter_9**)
 - common microsoft office formats
     - **ms_word** (**draft** with W)
     - **ms_excel** (landscape **draft** with X)
@@ -101,6 +174,12 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **ms_word_box** (W in box)
     - **ms_excel_box** (X in box)
     - **ms_powerpoint_box** (P in box)
+
+The following is a list of other future plans
+- Make the font variable (with opsz and FILL axes).
+- Host a website which allows searching both the extended and original icons.
+- Publish an npm package with json files for processing icons, easy font updating and subsetting, and ability to add custom icons.
+- Variable font with glyphs based on the textual icons.
 
 </details>
 
