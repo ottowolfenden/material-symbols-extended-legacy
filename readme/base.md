@@ -65,11 +65,8 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_mouse_right_click** (from pictogrammers mdi)
     - **_usb_drive** (from pictogrammers mdi)
 - icons from google earth
-    - **_to_location**
-    - **_cut_and_fill**
-    - **_path**
-    - **_polygon**
     - **_location_unknown**
+    - **_navigation_unknown**
     - **_select_area**
 - dice icons
     - **_dice_1**
