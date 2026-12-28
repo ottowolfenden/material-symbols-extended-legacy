@@ -13,7 +13,7 @@ read -rp "publish $1 release? [Y/n] " response
     exit 0
 }
 
-./src/main.sh || exit 1
+./src/main.sh --skipunzip --nofetch || exit 1
 
 git fetch origin --tags
 prevtag=$(git describe --tags --abbrev=0 2>/dev/null || echo "v0.0.0")

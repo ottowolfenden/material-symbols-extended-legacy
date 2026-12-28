@@ -7,6 +7,7 @@
             "runs-on": "ubuntu-latest",
             "steps": [
                 { "uses": "actions/checkout@v4", "with": { "fetch-depth": 0 } },
+                { "run": "pip install fonttools fontforge" },
                 { "run": "src/main.sh --skipunzip --nofetch" },
                 { "run": ".github/scripts/release-notes.sh > release-notes.md" },
                 {
