@@ -14,6 +14,13 @@
             "command": "bash",
             "args": ["-c", "./src/generate-readme.sh ${input:readmeopts}"],
             "problemMatcher": []
+        },
+        {
+            "label": "Publish release",
+            "type": "shell",
+            "command": "bash",
+            "args": ["-c", "./src/release.sh ${input:release}"],
+            "problemMatcher": []
         }
     ],
     "inputs": [
@@ -58,6 +65,22 @@
                 "separator": " ",
                 "options": [{ "label": "Skip generating SVGs", "value": "--nosvgs" }],
                 "default": "--cancel"
+            }
+        },
+        {
+            "id": "release",
+            "type": "command",
+            "command": "extension.commandvariable.pickStringRemember",
+            "args": {
+                "description": "",
+                "key": "release",
+                "separator": " ",
+                "options": [
+                    { "label": "Patch", "value": "patch" },
+                    { "label": "Minor", "value": "minor" },
+                    { "label": "Major", "value": "major" }
+                ],
+                "default": ""
             }
         }
     ]
