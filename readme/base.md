@@ -94,7 +94,6 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_linux** (penguin)
 - **_github**
 - **_ethernet** (cross-section of ethernet connector)
-- **_folder_unzip** (folder_zip with arrow up in bottom right like kde icon)
 - common microsoft office formats
     - **ms_word** (**draft** with W)
     - **ms_excel** (landscape **draft** with X)

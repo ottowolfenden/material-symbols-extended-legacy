@@ -4325,6 +4325,8 @@
     "hourglass_check": "U+FFFED",
     "thermometer_alert": "U+FFFFB",
     "format_image_inline_right": "U+FFFFD",
+    "_zip_extract": "U+10FF39",
+    "_folder_zip_extract": "U+10FF3A",
     "_streetview_pegman": "U+10FF3B",
     "_slope": "U+10FF3C",
     "_kml": "U+10FF3D",
