@@ -61,8 +61,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_sort_by_time_desc** (called **sort_clock_descending** in pictogrammers mdi)
     - **_sort_by_num_asc** (called **sort_numeric_ascending** in pictogrammers mdi)
     - **_sort_by_num_desc** (called **sort_numeric_descending** in pictogrammers mdi)
-    - **_mouse_left_click** (from pictogrammers mdi)
-    - **_mouse_right_click** (from pictogrammers mdi)
     - **_usb_drive** (from pictogrammers mdi)
     - **_file_tree** (from pictogrammers mdi)
 - dice icons
