@@ -1,6 +1,6 @@
 # Material Symbols Extended
 
-An extended version of Material Symbols Outlined icon fonts containing extra icons missing from the original fonts. The fonts have an optical size variations of 24px and 48px, each with a filled and non-filled variant (some icons only have a non-fill variant and are duplicated in the fill font).
+An extended version of Material Symbols Outlined icon fonts containing extra icons missing from the original fonts. The fonts have an optical size variations of 24px and 48px, each with a filled and non-filled variant (some icons only have a non-fill variant and are duplicated in the fill font). This project is not affiliated with Google in any way.
 
 This project uses the [FontTools](https://github.com/fonttools/fonttools) and [FontForge](https://github.com/fontforge/fontforge) Python libraries to combine the original Material Symbols fonts with SVGs produced in Figma.
 
@@ -557,7 +557,6 @@ The following is a list of other future plans
 </details>
 
 ## Using on the web
-
 To avoid loading huge font files when a page loads, you should [download the fonts](https://github.com/ottowolfenden/material-symbols-extended/raw/main/ttf-material-symbols-extended.zip) then create a font containing only the icons you need and compress to woff2. To do this, install [FontTools](https://github.com/fonttools/fonttools) with `pip install fonttools`, and run the command below but with the desired font variant and glyphs (the example command below creates a woff2 font in the 24px non-fill style with only the **search**, **_json** and **_tex** glyphs). It is necessary to include the a-z, 0-9, period and underscore glyphs for ligatures to work. The codepoints do not change when creating a subset so ligatures or codepoints can be used. To use codepoints instead of glyph names for specifying the subset, use the `--unicodes` option and supply a space separated list of unicode codepoints. See `fonttools subset --help` for more information. You can see the available glyph names in the [tables above](#icons-24) and in the icon name field when clicking on an icon in [Google Fonts](https://fonts.google.com/icons). It is worth using a subset of the font as for an app that uses 100 icons for example, generating a subset font with only those icons reduces the file size of the 24px fill font by 99% (1.4 MiB to 15 KiB)!
 
 ```bash
@@ -624,7 +623,6 @@ Icons can then be added to an HTML document as below for example. The last `<spa
 ```
 
 ## Using in Qt QML
-
 You can use the QML component below (paste into Icon.qml) for using the icons in Qt QML (the paths to the fonts in the `FontLoader`s may need changing). Icons can be filled by prefixing the name of the icon with "fill:" (useful for embedding icon map objects in JSON files), or by setting the `fill` property. The font automatically switches between 24px and 48px depending on `size`, which can be overidden with the `sizeMidpoint` property.
 
 ```qml
@@ -678,20 +676,17 @@ HoverHandler { id: hoverHandler }
 ```
 
 ## Adding more icons
-
 To add your own icons, either submit a PR with your SVGs so I can run the scripts to add the icons, or clone the repository and run the scripts yourself. For the latter, you must be using Linux, WSL or macOS (scripts have only been tested on Linux). If so, install `fonttools` and `fontforge`, then create a directory in ./svgs with the name of the icon and add four SVGs called `FILL,opsz@0,24.svg`, `FILL,opsz@1,24.svg`, `FILL,opsz@0,48.svg` and `FILL,opsz@1,48.svg` to it. Finally, run `./src/generate-fonts.sh` and the SVGs should be added to the fonts in the ./fonts directory. Make sure to follow the [Material Design 3 design principles](https://m3.material.io/styles/icons/designing-icons) and ensure your SVGs only use `<path>`, `<g>` and `<defs>` tags as tags like `<text>` and `<circle>` are not supported in the OpenType SVG table.
 
 ## Sources and credit
-
 The following are the sources of the icons in this project.
 - Some of the icons are drawn completely from scratch (e.g. **_vector**, **_spreadsheet**, **_atom**, **_code_html**) and don't use any assets or ideas from other projects.
-- Some are redrawn icons from the extended library in [Material Design Symbols Extended (Community)](https://www.figma.com/design/arVWIcdlNNZDKlyfg2AT9O/Material-Design-Symbols-Extended--Community-?node-id=2838-310) on Figma (e.g. **_gradient_horiz**, **_menu_open_rtl**).
+- Some are redrawn icons from [Material Design Symbols Extended (Community)](https://www.figma.com/design/arVWIcdlNNZDKlyfg2AT9O/Material-Design-Symbols-Extended--Community-?node-id=2838-310) on Figma (e.g. **_mouse_left_click**).
 - Some combine parts of icons from the official fonts (e.g. **_file_diff** uses the outline from the **contact_page** icon, **_file_font** uses the A from the **_slab_serif** icon, and **_folder_movies** uses the **folder** icon and **settings_cinematic_blur** icon). Some of the icons are only minor alterations to the original icons, e.g. **_lesson** and **_flip_vert**.
 - Some are icons found in Google products but not released in the official font (e.g. **_incognito**, **_zip**, **_slides_box**, **_material_design**).
 - Some are icons that are intended to identify programming languages and other projects (e.g. **_code_hs**, **_code_cmake**, **_code_ts**) and use ideas from their respective logos (see [NOTICE](https://github.com/ottowolfenden/material-symbols-extended/blob/main/NOTICE) repeated below).
 
 ## Notice
-
 This repository contains modified verions of
 [Google Material Symbols](https://github.com/google/material-design-icons/)
 (which is licensed under the Apache License 2.0) and is not affiliated with
