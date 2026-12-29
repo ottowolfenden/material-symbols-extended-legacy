@@ -450,14 +450,6 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- paste icons
-    - **_paste_location** (from gboard)
-    - **_paste_time** (from gboard)
-    - **_paste_spark** (from gboard)
-    - **_paste_person** (from gboard)
-    - **_paste_table** (small 2x2 grid)
-    - **_paste_file** (small draft icon from **_folder_documents**)
-    - **_paste_special** (star)
 - icons from [Material Design Symbols Extended (Community)](https://www.figma.com/design/arVWIcdlNNZDKlyfg2AT9O/Material-Design-Symbols-Extended--Community-?node-id=2838-310) (redrawn and adding a 48px variant)
     - **_nothing** (called **display_dim** in extended library)
     - **_circle_play** (called **debug** in extended library)
@@ -500,6 +492,7 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_linux** (penguin)
 - **_github**
 - **_ethernet** (cross-section of ethernet connector)
+- **_inspect_clipboard** (based on paste icon)
 - alphabet and number icons
     - **_alpha_box_a**, **_alpha_circle_a**
     - **_alpha_box_b**, **_alpha_circle_b**
