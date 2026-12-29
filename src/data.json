@@ -250,6 +250,9 @@
         "frame_git_off",
         "git_box",
         "git_box_off",
+        "cloud_send",
+        "remote",
+        "desktop_remote",
         "language_history",
         "language_search",
         "yarn_ball",
@@ -428,10 +431,7 @@
         "git_staged_deleted",
         "git_staged_modified",
         "git_staged_renamed",
-        "git_staged_typechanged",
-        "cloud_send",
-        "desktop_remote",
-        "remote"
+        "git_staged_typechanged"
     ],
     "glyphNames": {
         ".": "period",
