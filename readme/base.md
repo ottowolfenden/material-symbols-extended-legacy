@@ -46,7 +46,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_bug_play** (called **bug_play** in pictogrammers mdi)
     - **_bug_stop** (called **bug_stop** in pictogrammers mdi)
     - **_list_status** (called **list_status** in pictogrammers mdi)
-    - **_remote_desktop** (called **remote_desktop** in pictogrammers mdi, could also add one without monitor and just chevrons)
     - **_sort_by_date_asc** (called **sort_calendar_ascending** in pictogrammers mdi)
     - **_sort_by_date_desc** (called **sort_calendar_descending** in pictogrammers mdi)
     - **_sort_by_time_asc** (called **sort_clock_ascending** in pictogrammers mdi)
@@ -178,6 +177,7 @@ The following are the sources of the icons in this project.
 - Some are redrawn icons from [Material Design Symbols Extended (Community)](https://www.figma.com/design/arVWIcdlNNZDKlyfg2AT9O/Material-Design-Symbols-Extended--Community-?node-id=2838-310) on Figma (e.g. **_mouse_left_click**).
 - Some combine parts of icons from the official fonts (e.g. **_file_diff** uses the outline from the **contact_page** icon, **_file_font** uses the A from the **_slab_serif** icon, and **_folder_movies** uses the **folder** icon and **settings_cinematic_blur** icon). Some of the icons are only minor alterations to the original icons, e.g. **_lesson** and **_flip_vert**.
 - Some are icons found in Google products but not released in the official font (e.g. **_incognito**, **_zip**, **_slides_box**, **_material_design**).
+- Some are inspired by [VS Code Codicons](https://github.com/microsoft/vscode-codicons) (e.g. **_remote**, **_cloud_send**) but never use parts of codicons.
 - Some are icons that are intended to identify programming languages and other projects (e.g. **_code_hs**, **_code_cmake**, **_code_ts**) and use ideas from their respective logos (see [NOTICE](https://github.com/ottowolfenden/material-symbols-extended/blob/main/NOTICE) repeated below).
 
 ## Notice

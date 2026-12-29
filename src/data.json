@@ -5,6 +5,7 @@
         "bin_box": "0x10FFBA",
         "book_code": "0x10FFFD",
         "c_plus_plus": "0x10FFA9",
+        "cloud_send": "0x10FF29",
         "code_ahk": "0x10FF7D",
         "code_angular": "0x10FF75",
         "code_asm": "0x10FF88",
@@ -51,6 +52,7 @@
         "content_cut_alt": "0x10FF4F",
         "contours": "0x10FF3F",
         "cut_and_fill": "0x10FF38",
+        "desktop_remote": "0x10FF28",
         "docs": "0x10FF63",
         "docs_box": "0x10FF62",
         "file_3d": "0x10FFFC",
@@ -158,6 +160,7 @@
         "polygon": "0x10FF36",
         "presentation": "0x10FFE4",
         "protobuf": "0x10FF86",
+        "remote": "0x10FF27",
         "rename": "0x10FFBD",
         "run_debug": "0x10FFBF",
         "run_debug_large": "0x10FF50",
@@ -425,7 +428,10 @@
         "git_staged_deleted",
         "git_staged_modified",
         "git_staged_renamed",
-        "git_staged_typechanged"
+        "git_staged_typechanged",
+        "cloud_send",
+        "desktop_remote",
+        "remote"
     ],
     "glyphNames": {
         ".": "period",
