@@ -312,6 +312,11 @@
         "paste_values",
         "paste_mail",
         "paste_phone",
+        "paste_document",
+        "paste_location",
+        "paste_person",
+        "paste_table",
+        "paste_time",
         "docs",
         "sheets",
         "slides",
@@ -420,12 +425,7 @@
         "git_staged_deleted",
         "git_staged_modified",
         "git_staged_renamed",
-        "git_staged_typechanged",
-        "paste_document",
-        "paste_location",
-        "paste_person",
-        "paste_table",
-        "paste_time"
+        "git_staged_typechanged"
     ],
     "glyphNames": {
         ".": "period",
