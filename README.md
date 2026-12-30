@@ -1,6 +1,6 @@
 # Material Symbols Extended
 
-An extended version of Material Symbols Outlined icon fonts containing extra icons missing from the original fonts. The fonts have an optical size variations of 24px and 48px, each with a filled and non-filled variant (some icons only have a non-fill variant and are duplicated in the fill font). This project is not affiliated with Google in any way.
+An extended version of Material Symbols Outlined icon fonts containing extra icons missing from the original fonts. The fonts have an optical size variations of 24px and 48px, each with a filled and non-filled variant (some icons only have a non-fill variant and are duplicated in the fill font). This project is not affiliated with Google in any way. The fonts are static for now but I am working on producing fonts that have an opsz axis (with 24pt and 48pt masters) and a FILL axis (with 0 and 1 masters).
 
 This project uses the [FontTools](https://github.com/fonttools/fonttools) and [FontForge](https://github.com/fontforge/fontforge) Python libraries to combine the original Material Symbols fonts with SVGs produced in Figma.
 
