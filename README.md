@@ -465,7 +465,7 @@ Below are the icons which have been added so far (original Material Symbols are 
 <details>
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
-The following is a list of icons planned to be added, in a rough priority order.
+The following is a list of icons planned to be added, in a rough priority order. Currently the variable font is being worked on but when the existing icons have been added more icons from this list will be designed.
 - icons from [Material Design Symbols Extended (Community)](https://www.figma.com/design/arVWIcdlNNZDKlyfg2AT9O/Material-Design-Symbols-Extended--Community-?node-id=2838-310) (redrawn and adding a 48px variant)
     - **_nothing** (called **display_dim** in extended library)
     - **_circle_play** (called **debug** in extended library)
@@ -501,50 +501,51 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_ocaml**
     - **_code_perl**
     - **_code_kubernetes**
+- icons provided by codicons (not using codicons)
+    - **_pull_request_error**
+    - **_pull_request_draft**
+    - **_pull_request_done**
+    - **_pull_request_create**
+    - **_pull_request_comment**
+    - **_pull_request_closed**
+    - **_git_compare**
 - **_parentheses** (to go with **data_object** (braces) and **data_array** (square brackets))
 - **_parentheses_box** (to go with **_json**)
 - **_array_box** (to go with **_json** and **_parentheses_box**)
 - **_linux** (penguin)
 - **_github**
+- **_terminal_debug**
 - **_ethernet** (cross-section of ethernet connector)
 - **_inspect_clipboard** (based on paste icon)
-- alphabet and number icons
-    - **_alpha_box_a**, **_alpha_circle_a**
-    - **_alpha_box_b**, **_alpha_circle_b**
-    - **_alpha_box_c**, **_alpha_circle_c**
-    - **_alpha_box_d**, **_alpha_circle_d**
-    - **_alpha_box_e**, **_alpha_circle_e**
-    - **_alpha_box_f**, **_alpha_circle_f**
-    - **_alpha_box_g**, **_alpha_circle_g**
-    - **_alpha_box_h**, **_alpha_circle_h**
-    - **_alpha_box_i**, **_alpha_circle_i**
-    - **_alpha_box_j**, **_alpha_circle_j**
-    - **_alpha_box_k**, **_alpha_circle_k**
-    - **_alpha_box_l**, **_alpha_circle_l**
-    - **_alpha_box_m**, **_alpha_circle_m**
-    - **_alpha_box_n**, **_alpha_circle_n**
-    - **_alpha_box_o**, **_alpha_circle_o**
-    - **_alpha_box_p**, **_alpha_circle_p**
-    - **_alpha_box_q**, **_alpha_circle_q**
-    - **_alpha_box_r**, **_alpha_circle_r**
-    - **_alpha_box_s**, **_alpha_circle_s**
-    - **_alpha_box_t**, **_alpha_circle_t**
-    - **_alpha_box_u**, **_alpha_circle_u**
-    - **_alpha_box_v**, **_alpha_circle_v**
-    - **_alpha_box_w**, **_alpha_circle_w**
-    - **_alpha_box_x**, **_alpha_circle_x**
-    - **_alpha_box_y**, **_alpha_circle_y**
-    - **_alpha_box_z**, **_alpha_circle_z**
-    - **_num_box_0** (alias for **looks_0**), **_num_circle_0** (alias for **counter_0**)
-    - **_num_box_1** (alias for **looks_one**), **_num_circle_1** (alias for **counter_1**)
-    - **_num_box_2** (alias for **looks_two**), **_num_circle_2** (alias for **counter_2**)
-    - **_num_box_3** (alias for **looks_3**), **_num_circle_3** (alias for **counter_3**)
-    - **_num_box_4** (alias for **looks_4**), **_num_circle_4** (alias for **counter_4**)
-    - **_num_box_5** (alias for **looks_5**), **_num_circle_5** (alias for **counter_5**)
-    - **_num_box_6** (alias for **looks_6**), **_num_circle_6** (alias for **counter_6**)
-    - **_num_box_7** (alias for **looks_7**), **_num_circle_7** (alias for **counter_7**)
-    - **_num_box_8** (alias for **looks_8**), **_num_circle_8** (alias for **counter_8**)
-    - **_num_box_9** (alias for **looks_9**), **_num_circle_9** (alias for **counter_9**)
+- **_looks_1** (alias for **_looks_one** for more convenient use since the rest of the looks and counter icons use digits)
+- **_looks_2** (alias for **_looks_two** for more convenient use since the rest of the looks and counter icons use digits)
+- alphabet icons (to go with **looks_1**, **looks_2**, **looks_3** etc.)
+    - **_alpha_a_box**, **_alpha_a_circle**
+    - **_alpha_b_box**, **_alpha_b_circle**
+    - **_alpha_c_box**, **_alpha_c_circle**
+    - **_alpha_d_box**, **_alpha_d_circle**
+    - **_alpha_e_box**, **_alpha_e_circle**
+    - **_alpha_f_box**, **_alpha_f_circle**
+    - **_alpha_g_box**, **_alpha_g_circle**
+    - **_alpha_h_box**, **_alpha_h_circle**
+    - **_alpha_i_box**, **_alpha_i_circle**
+    - **_alpha_j_box**, **_alpha_j_circle**
+    - **_alpha_k_box**, **_alpha_k_circle**
+    - **_alpha_l_box**, **_alpha_l_circle**
+    - **_alpha_m_box**, **_alpha_m_circle**
+    - **_alpha_n_box**, **_alpha_n_circle**
+    - **_alpha_o_box**, **_alpha_o_circle**
+    - **_alpha_p_box**, **_alpha_p_circle**
+    - **_alpha_q_box**, **_alpha_q_circle**
+    - **_alpha_r_box**, **_alpha_r_circle**
+    - **_alpha_s_box**, **_alpha_s_circle**
+    - **_alpha_t_box**, **_alpha_t_circle**
+    - **_alpha_u_box**, **_alpha_u_circle**
+    - **_alpha_v_box**, **_alpha_v_circle**
+    - **_alpha_w_box**, **_alpha_w_circle**
+    - **_alpha_x_box**, **_alpha_x_circle**
+    - **_alpha_y_box**, **_alpha_y_circle**
+    - **_alpha_z_box**, **_alpha_z_circle**
 - common microsoft office formats
     - **ms_word** (**draft** with W)
     - **ms_excel** (landscape **draft** with X)
